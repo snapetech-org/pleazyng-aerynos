@@ -400,6 +400,24 @@
     "release": 99,
     "channel_tag": "main-9d87ea55f068-r99",
     "channel_url": "https://github.com/snapetech-org/pleazyng-aerynos/releases/tag/main-9d87ea55f068-r99",
-    "published_at": "2026-12-05T14:33:30.574408+00:00"
+    "published_at": "2026-12-05T14:33:30.574408+00:00",
+    "public_verification": {
+      "status": "passed",
+      "source_sha": "9d87ea55f068d0647fb9dfb120a9d24108feddb6",
+      "version": "3.0.55+214",
+      "release": 99,
+      "tag": "main-9d87ea55f068-r99",
+      "checks": [
+        "anonymous_live_index_digest",
+        "anonymous_pinned_index_digest",
+        "native_live_moss_install",
+        "native_pinned_moss_reinstall",
+        "ordinary_launch",
+        "runtime_source_version"
+      ],
+      "run_url": "https://github.com/snapetech-org/pleazyng-aerynos/actions/runs/47529531933",
+      "verified_at": "2026-12-05T14:38:18.464084+00:00",
+      "report_sha256": "68547f4e82b0c8109b514714d828e2ac2ee219ed3cf7a0d19b81df6af888cd04"
+    }
   }
 }
