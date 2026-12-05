@@ -37,7 +37,7 @@ class PublishedStagingTests(unittest.TestCase):
         workflow = Path(__file__).resolve().parents[1] / '.github/workflows/sync.yml'
         text = workflow.read_text(encoding='utf-8')
         self.assertIn('repository: snapetech-org/pleazyng\n'
-                      '          ref: 7e73a69b61e5b090891ea4ae14d3f0c6b9b46fb1\n'
+                      '          ref: 63cebf15971145b22e2e5eeb2ceb012fb5dabc3a\n'
                       '          path: tooling', text)
         self.assertIn('python3 scripts/stage_release.py --tooling tooling \\', text)
         self.assertNotIn('path: source', text)

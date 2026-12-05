@@ -479,7 +479,7 @@ class MacosPackagingProvenanceTests(unittest.TestCase):
         retry = (root / '.github/workflows/retry-publish.yml').read_text(encoding='utf-8')
         public = (root / '.github/workflows/verify-public.yml').read_text(encoding='utf-8')
         checkout = ('repository: snapetech-org/pleazyng\n'
-                    '          ref: 7e73a69b61e5b090891ea4ae14d3f0c6b9b46fb1\n'
+                    '          ref: 63cebf15971145b22e2e5eeb2ceb012fb5dabc3a\n'
                     '          path: tooling\n          persist-credentials: false\n'
                     '          sparse-checkout: scripts')
         self.assertEqual(sync.count(checkout), 3)
