@@ -14,6 +14,8 @@
   "build": true,
   "verify_public": true,
   "release": 70,
-  "phase": "building",
-  "observed_at": "2026-12-05T00:59:11.923721+00:00"
+  "phase": "failed",
+  "observed_at": "2026-12-05T00:59:11.923721+00:00",
+  "failed_at": "2026-12-05T01:11:28.614356+00:00",
+  "retry_after": "2026-12-05T01:41:28.614369+00:00"
 }
