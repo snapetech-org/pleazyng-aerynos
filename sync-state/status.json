@@ -1,6 +1,19 @@
 {
-  "source_sha": "d240ae2c8700a895c8a7b9d8ddcfb3b2204d3fe4",
-  "core_tag": "v3.0.52",
-  "phase": "published",
-  "published_at": "2026-11-25T18:44:15.863265+00:00"
+  "source_sha": "9d87ea55f068d0647fb9dfb120a9d24108feddb6",
+  "core_producer_run_id": 47433929295,
+  "core_tag": "v3.0.55",
+  "core_release_id": 469890918,
+  "core_linux_sha256": "a5f847312818ae2e479248532fe9b3f2c66487aa9a0741a18b7bfe8e30896833",
+  "core_release_url": "https://github.com/snapetech-org/pleazyng/releases/tag/v3.0.55",
+  "core_run_id": 47454874661,
+  "core_run_attempt": 1,
+  "core_source_sha": "dfda4ee171e5c4530d7bf206f77e4b258e3568ca",
+  "version_tag_source_sha": "9d87ea55f068d0647fb9dfb120a9d24108feddb6",
+  "core_packaging_source_sha": "9d87ea55f068d0647fb9dfb120a9d24108feddb6",
+  "core_recovery_sha256": "8ebb0eaae610a9ac43d00ce7c554e757b8fcd6e323c3c6e8c7682823f28538b5",
+  "build": true,
+  "verify_public": true,
+  "release": 70,
+  "phase": "building",
+  "observed_at": "2026-12-05T00:59:11.923721+00:00"
 }
