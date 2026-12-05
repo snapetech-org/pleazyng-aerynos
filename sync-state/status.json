@@ -13,9 +13,7 @@
   "core_recovery_sha256": "8ebb0eaae610a9ac43d00ce7c554e757b8fcd6e323c3c6e8c7682823f28538b5",
   "build": true,
   "verify_public": true,
-  "release": 98,
-  "phase": "failed",
-  "observed_at": "2026-12-05T05:07:36.261354+00:00",
-  "failed_at": "2026-12-05T05:19:47.812754+00:00",
-  "retry_after": "2026-12-05T05:49:47.812766+00:00"
+  "release": 99,
+  "phase": "building",
+  "observed_at": "2026-12-05T14:17:39.288980+00:00"
 }
