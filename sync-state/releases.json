@@ -374,5 +374,32 @@
       "verified_at": "2026-11-25T18:49:48.896436+00:00",
       "report_sha256": "6a48119fa1a4ee7d767f5561801af9f74441f918865d4612403c983997a58d21"
     }
+  },
+  "v3.0.55": {
+    "tag": "v3.0.55",
+    "release_id": 469890918,
+    "url": "https://github.com/snapetech-org/pleazyng/releases/tag/v3.0.55",
+    "linux_sha256": "a5f847312818ae2e479248532fe9b3f2c66487aa9a0741a18b7bfe8e30896833",
+    "source_sha": "9d87ea55f068d0647fb9dfb120a9d24108feddb6",
+    "linux_producer_run_id": 47433929295,
+    "assembler_run_id": 47454874661,
+    "assembler_run_attempt": 1,
+    "assembler_source_sha": "dfda4ee171e5c4530d7bf206f77e4b258e3568ca",
+    "version_tag_source_sha": "9d87ea55f068d0647fb9dfb120a9d24108feddb6",
+    "qualification_run_id": 47529531933,
+    "packaging_recovery": {
+      "packaging_source_sha": "9d87ea55f068d0647fb9dfb120a9d24108feddb6",
+      "receipt_sha256": "8ebb0eaae610a9ac43d00ce7c554e757b8fcd6e323c3c6e8c7682823f28538b5",
+      "approval": {
+        "supplemental_apple_qualification": 47433929295,
+        "assembly_run_id": 47454874661,
+        "assembly_attempt": 1
+      }
+    },
+    "version": "3.0.55+214",
+    "release": 99,
+    "channel_tag": "main-9d87ea55f068-r99",
+    "channel_url": "https://github.com/snapetech-org/pleazyng-aerynos/releases/tag/main-9d87ea55f068-r99",
+    "published_at": "2026-12-05T14:33:30.574408+00:00"
   }
 }

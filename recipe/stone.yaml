@@ -1,11 +1,11 @@
 # SPDX-License-Identifier: GPL-3.0-only
 name        : pleazyng
-version     : "3.0.52"
-release     : 69
+version     : "3.0.55"
+release     : 99
 homepage    : https://github.com/snapetech-org/pleazyng
 upstreams   :
-    - https://github.com/snapetech-org/pleazyng-aerynos/releases/download/main-d240ae2c8700-r69/pleazyng-linux-x64.tar.gz:
-        hash: d3d0d6cbc763faf048bf78e13c9de2ed6289c893ee1b1dc8728c225e2efe2676
+    - https://github.com/snapetech-org/pleazyng-aerynos/releases/download/main-9d87ea55f068-r99/pleazyng-linux-x64.tar.gz:
+        hash: a5f847312818ae2e479248532fe9b3f2c66487aa9a0741a18b7bfe8e30896833
         stripdirs: 0
         unpackdir: pleazyng
     - https://security.ubuntu.com/ubuntu/pool/main/w/webkit2gtk/libwebkit2gtk-4.1-0_2.52.6-0ubuntu0.24.04.2_amd64.deb:
