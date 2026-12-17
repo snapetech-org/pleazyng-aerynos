@@ -137,5 +137,12 @@
     "observed_at": "2026-12-05T05:07:36.261354+00:00",
     "failed_at": "2026-12-05T05:19:47.812754+00:00",
     "retry_after": "2026-12-05T05:49:47.812766+00:00"
+  },
+  "v3.0.60": {
+    "phase": "failed",
+    "release_id": 486901428,
+    "failed_at": "2026-12-17T19:24:00.836581+00:00",
+    "reason": "Source must be a trusted-main release run for this version, completed before reuse.",
+    "retry_after": "2026-12-17T19:54:00.836601+00:00"
   }
 }
