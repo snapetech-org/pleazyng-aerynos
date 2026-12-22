@@ -148,8 +148,8 @@
   "v3.0.61": {
     "phase": "failed",
     "release_id": 488774601,
-    "failed_at": "2026-12-22T18:04:53.402359+00:00",
+    "failed_at": "2026-12-22T22:58:50.882549+00:00",
     "reason": "Source must be a trusted-main release run for this version, completed before reuse.",
-    "retry_after": "2026-12-22T18:34:53.402379+00:00"
+    "retry_after": "2026-12-22T23:28:50.882572+00:00"
   }
 }
