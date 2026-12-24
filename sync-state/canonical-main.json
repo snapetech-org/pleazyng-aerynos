@@ -1,6 +1,6 @@
 {
-  "source_sha": "cd86477eb250667bd64854b6b7c3381ffd8ac12a",
-  "source_url": "https://github.com/snapetech-org/pleazyng/commit/cd86477eb250667bd64854b6b7c3381ffd8ac12a",
-  "observed_at": "2026-12-24T03:12:12.972306+00:00",
+  "source_sha": "967b419b4e3186033880a03c17f970fc404762db",
+  "source_url": "https://github.com/snapetech-org/pleazyng/commit/967b419b4e3186033880a03c17f970fc404762db",
+  "observed_at": "2026-12-24T03:16:49.402647+00:00",
   "purpose": "source tracking; not package qualification"
 }
