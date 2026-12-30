@@ -14,6 +14,7 @@ concurrency:
   cancel-in-progress: false
 jobs:
   plan:
+    timeout-minutes: 20
     runs-on: ubuntu-24.04
     permissions:
       contents: write
@@ -106,6 +107,7 @@ jobs:
   publish:
     needs: [plan, qualify]
     if: ${{ always() && needs.plan.outputs.build == 'true' && needs.qualify.result == 'success' }}
+    timeout-minutes: 120
     runs-on: ubuntu-24.04
     permissions:
       contents: write
@@ -148,6 +150,7 @@ jobs:
   retain-last-good:
     needs: [plan, build, qualify, publish]
     if: ${{ always() && needs.plan.outputs.build == 'true' && needs.publish.result != 'success' }}
+    timeout-minutes: 20
     runs-on: ubuntu-24.04
     permissions:
       contents: write

@@ -1,10 +1,14 @@
 name: Deliver published releases to aerynOS
 on:
   schedule:
-    - cron: '2,7,12,17,22,27,32,37,42,47,52,57 * * * *'
+    - cron: '7,37 * * * *'
   workflow_dispatch:
 permissions:
   contents: read
+concurrency:
+  group: check-reconcile-${{ github.event_name }}-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: false
+
 jobs:
   reconcile:
     permissions:
