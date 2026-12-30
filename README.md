@@ -1,5 +1,16 @@
 # Pleazyng for aerynOS
 
+<p align="center">
+  <a href="https://github.com/snapetech-org/pleazyng-aerynos/actions/workflows/sync.yml"><img src="https://github.com/snapetech-org/pleazyng-aerynos/actions/workflows/sync.yml/badge.svg" alt="Package synchronization status"></a>
+  <a href="https://github.com/snapetech-org/pleazyng-aerynos/releases"><img src="https://img.shields.io/github/v/release/snapetech-org/pleazyng-aerynos?sort=date&amp;include_prereleases&amp;label=preview&amp;color=007ec6" alt="Latest prerelease"></a>
+  <a href="feed/"><img src="https://img.shields.io/badge/moss-feed-007ec6?logo=linux&amp;logoColor=white" alt="moss feed"></a>
+  <br>
+  <a href="#install"><img src="https://img.shields.io/badge/aerynOS-x86--64-346da6?logo=linux&amp;logoColor=white" alt="aerynOS x86-64"></a>
+  <a href="https://github.com/snapetech-org/pleazyng"><img src="https://img.shields.io/badge/base-Pleazyng-873aac" alt="base Pleazyng"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-GPL--3.0-de5a32" alt="license GPL-3.0"></a>
+  <a href="https://github.com/snapetech-org/pleazyng-aerynos/issues"><img src="https://img.shields.io/badge/support-issues-5865F2?logo=github&amp;logoColor=white" alt="support issues"></a>
+</p>
+
 An independent **x86-64 preview channel** for the Pleazyng media client. This feed is maintained separately from the official aerynOS repository.
 
 [Install](#install) · [Package feed](feed/) · [Qualification](qualification.json) · [Last known good build](sync-state/last-good.json) · [Licensing](guides/feed-maintenance.md#source-and-licensing) · [All guides](guides/README.md)
